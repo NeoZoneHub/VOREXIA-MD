@@ -1,35 +1,26 @@
-{=html}
+
 <p align="center">
 
-`<img src="https://img.shields.io/badge/V%C3%98R%CE%9EXIA-WhatsApp%20Automation-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="VØRΞXIA — WhatsApp Automation">`{=html}
-```{=html}
+<img src="https://img.shields.io/badge/V%C3%98R%CE%9EXIA-WhatsApp%20Automation-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="VØRΞXIA — WhatsApp Automation">
 </p>
 
-```{=html}
+
 <h1 align="center">
-```
 VØRΞXIA
-```{=html}
 </h1>
-```
-```{=html}
 <p align="center">
-```
 `<strong>`{=html}Bot WhatsApp multifonctionnel, modulaire et
 évolutif`</strong>`{=html}`<br>`{=html} Automatisez vos conversations,
 administrez vos communautés et développez vos propres fonctionnalités.
-```{=html}
+
 </p>
-```
-```{=html}
+
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/Node.js-%3E%3D%2018.17.0-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18.17+">`{=html}
-`<img src="https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Baileys">`{=html}
-`<img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="Licence MIT">`{=html}
-```{=html}
+`<img src="https://img.shields.io/badge/Node.js-%3E%3D%2018.17.0-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js 18.17+">
+`<img src="https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp Baileys">
+`<img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="Licence MIT">
 </p>
-```
+
 
 ------------------------------------------------------------------------
 
