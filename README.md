@@ -1,10 +1,10 @@
 {=html}
 <p align="center">
-```
+
 `<img src="https://img.shields.io/badge/V%C3%98R%CE%9EXIA-WhatsApp%20Automation-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="VØRΞXIA — WhatsApp Automation">`{=html}
 ```{=html}
 </p>
-```
+
 ```{=html}
 <h1 align="center">
 ```
@@ -369,10 +369,10 @@ Ce projet est distribué sous licence **MIT**. Consultez le fichier
 
 ```{=html}
 <p align="center">
-```
+
 `<strong>`{=html}⚡ VØRΞXIA --- Votre base, vos règles, votre bot.
 ⚡`</strong>`{=html}`<br>`{=html} `<sub>`{=html}Construit pour évoluer.
 Conçu pour durer.`</sub>`{=html}
 ```{=html}
 </p>
-```
+
