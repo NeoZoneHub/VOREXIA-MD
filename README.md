@@ -1,4 +1,4 @@
-```{=html}
+{=html}
 <p align="center">
 ```
 `<img src="https://img.shields.io/badge/V%C3%98R%CE%9EXIA-WhatsApp%20Automation-111827?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="VØRΞXIA — WhatsApp Automation">`{=html}
